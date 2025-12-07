@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App | Maskuade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="bn-regular">
+            <h1>🌤️ Weather Check</h1>
+            <p>Get real-time weather for any city</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Enter city name...">
+                <button class="bn-regular" id="search-btn">Search</button>
+            </div>
+            <div class="show-data" id="show-data">
+                <div class="head bn-regular" id="head">Weather Of</div>
+                <div id="date-time" class="datetime">Date Here</div>
+                <div class="data-row-set" id="data-row-set">
+                    <div class="row-data bn-regular" id="temperature">Temperature :-</div>
+                    <div class="row-data bn-regular" id="windspeed">WindSpeed :-</div>
+                    <div class="row-data bn-regular" id="humidity">Humidity :-</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
